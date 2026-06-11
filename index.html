@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte - Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <h1>AgroForte</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#producao">Produção</a></li>
+                    <li><a href="#meio-ambiente">Meio Ambiente</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Landing Page -->
+    <section id="home" class="landing">
+        <div class="container">
+            <h2>Bem-vindo ao AgroForte</h2>
+            <p>Explorando o equilíbrio entre produção agrícola e sustentabilidade ambiental.</p>
+            <img src="https://via.placeholder.com/800x400.png?text=IA+AgroForte" alt="Imagem IA sobre agricultura sustentável">
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre AgroForte</h2>
+            <p>AgroForte é um blog dedicado a discutir práticas agrícolas modernas que respeitam o meio ambiente, promovendo inovação e sustentabilidade.</p>
+            <img src="https://via.placeholder.com/600x300.png?text=Sobre+AgroForte" alt="Imagem IA sobre AgroForte">
+        </div>
+    </section>
+
+    <!-- Seção Produção -->
+    <section id="producao" class="producao">
+        <div class="container">
+            <h2>Futuro da Produção</h2>
+            <p>Inovações tecnológicas estão transformando a agricultura, aumentando a eficiência e reduzindo impactos ambientais.</p>
+            <img src="https://via.placeholder.com/600x300.png?text=Produção+Sustentável" alt="Imagem IA sobre produção agrícola">
+        </div>
+    </section>
+
+    <!-- Seção Meio Ambiente -->
+    <section id="meio-ambiente" class="meio-ambiente">
+        <div class="container">
+            <h2>Meio Ambiente</h2>
+            <p>Equilibrar produção e preservação é essencial para garantir um futuro sustentável para todos.</p>
+            <img src="https://via.placeholder.com/600x300.png?text=Meio+Ambiente+Sustentável" alt="Imagem IA sobre meio ambiente">
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Entre em contato para colaborar ou saber mais sobre práticas sustentáveis na agricultura.</p>
+            <form>
+                <input type="text" placeholder="Nome" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AgroForte. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* Cores e estilo geral */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    color: #ff073a;
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1a1a1a;
+    padding: 20px 0;
+    border-bottom: 2px solid #ff073a;
+}
+
+header h1 {
+    color: #ff073a;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Seções */
+section {
+    padding: 60px 0;
+}
+
+section img {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 20px auto 0;
+    border: 2px solid #ff073a;
+    border-radius: 10px;
+}
+
+/* Landing page */
+.landing h2 {
+    text-align: center;
+    color: #ff073a;
+    font-size: 2.5em;
+}
+
+.landing p {
+    text-align: center;
+    font-size: 1.2em;
+}
+
+/* Contato */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ff073a;
+    border-radius: 5px;
+    background-color: #1a1a1a;
+    color: #fff;
+    resize: none;
+}
+
+form button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff073a;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #e6002b;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1a1a1a;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 2px solid #ff073a;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .landing h2 {
+        font-size: 2em;
+    }
+
+    form input, form textarea {
+        font-size: 1em;
+    }
+}
